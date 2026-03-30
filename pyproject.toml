@@ -1,0 +1,20 @@
+[project]
+name = "so-challenge"
+version = "0.1.0"
+description = "Stack Overflow challenge project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "matplotlib",
+    "requests",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
